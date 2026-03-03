@@ -1,0 +1,2 @@
+dataset,method,acc_cost,flip_rate,tau_mean,n_seeds
+HIGGS,proposed,-0.0003 ± 0.0005,0.0039 ± 0.0023,500.6226 ± 66.7405,5

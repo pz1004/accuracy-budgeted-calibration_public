@@ -1,0 +1,167 @@
+[
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 99.0,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0014999999999999458,
+    "reg_ucb": 0.015801372493677236,
+    "certified": false,
+    "p99_latency_ms": 6.340520363572726,
+    "throughput_degradation": 0.20654643486475532
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.053162114883791904,
+    "risk_threshold": 99.0,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0014999999999999458,
+    "reg_ucb": 0.015946861907031543,
+    "certified": false,
+    "p99_latency_ms": 6.384259489511129,
+    "throughput_degradation": 0.18698423509642537
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.0,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.424456452581796,
+    "throughput_degradation": 0.19286198933445864
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.0,
+    "K_safe": 669,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01652789246538562,
+    "certified": false,
+    "p99_latency_ms": 6.4260194341814625,
+    "throughput_degradation": 0.19441307701737442
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.0,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.433510380025217,
+    "throughput_degradation": 0.19429156597133856
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.5,
+    "K_safe": 669,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.0162375597905322,
+    "certified": false,
+    "p99_latency_ms": 6.436842042269541,
+    "throughput_degradation": 0.195333202123662
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.9,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.449887306053242,
+    "throughput_degradation": 0.1963583124549484
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.9,
+    "K_safe": 669,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.456376058497148,
+    "throughput_degradation": 0.19638310985820695
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.5,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.457657511217025,
+    "throughput_degradation": 0.1950893400192375
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.9,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.4600228503468164,
+    "throughput_degradation": 0.19613734805423022
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.5,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.462618043957523,
+    "throughput_degradation": 0.19542045993916035
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 99.9,
+    "K_safe": 669,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.463329592406435,
+    "throughput_degradation": 0.1963946365773548
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 100.0,
+    "K_safe": 669,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.463529395551531,
+    "throughput_degradation": 0.1964101874819657
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 100.0,
+    "K_safe": 1000,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.463529395551531,
+    "throughput_degradation": 0.1964101874819657
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.026581057441895952,
+    "risk_threshold": 100.0,
+    "K_safe": 669,
+    "acc_drop_search": 0.0004999999999999449,
+    "reg_ucb": 0.01609225719449007,
+    "certified": false,
+    "p99_latency_ms": 6.463529395551531,
+    "throughput_degradation": 0.1964101874819657
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "method": "gate_only",
+  "theta": 0.9942880583743092,
+  "m": 1,
+  "K_cap": 1000,
+  "sigma": 0.0,
+  "risk_probe_trees": 100,
+  "risk_score_type": "flip_count",
+  "risk_threshold": 99.0,
+  "K_safe": 912,
+  "ablation_reference": "selected_proposed_config"
+}

@@ -1,0 +1,20 @@
+# Python cache and virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local data/models/logs
+logs/
+datasets/
+models/
+
+# Generic OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Ignore new outputs by default, keep curated reproducibility artifacts
+outputs/*
+!outputs/run_final/
+!outputs/run_final/**
+!outputs/run_phase1_20260301_121526/
+!outputs/run_phase1_20260301_121526/**

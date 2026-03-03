@@ -1,0 +1,53 @@
+[
+  {
+    "m": 1,
+    "theta": 1.5570132549071733,
+    "acc_full": 0.907695415067663,
+    "acc_theta": 0.9032518683094325,
+    "acc_drop": 0.004443546758230554,
+    "flip_rate": 0.004847505554433448,
+    "k_reg": 46,
+    "reg_rate": 0.004645526156332054,
+    "tau_mean": 419.9469804079984,
+    "tau_p50": 148.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_theta_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 171
+  },
+  {
+    "m": 3,
+    "theta": 1.5570132549071733,
+    "acc_full": 0.907695415067663,
+    "acc_theta": 0.9032518683094325,
+    "acc_drop": 0.004443546758230554,
+    "flip_rate": 0.004847505554433448,
+    "k_reg": 46,
+    "reg_rate": 0.004645526156332054,
+    "tau_mean": 421.30347404564736,
+    "tau_p50": 149.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_theta_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 171
+  },
+  {
+    "m": 5,
+    "theta": 1.5051476262981542,
+    "acc_full": 0.907695415067663,
+    "acc_theta": 0.9029488992122804,
+    "acc_drop": 0.00474651585538266,
+    "flip_rate": 0.0051504746515855385,
+    "k_reg": 49,
+    "reg_rate": 0.004948495253484145,
+    "tau_mean": 406.20642294485964,
+    "tau_p50": 124.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_theta_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 172
+  }
+]

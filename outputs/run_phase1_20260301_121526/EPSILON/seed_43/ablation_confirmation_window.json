@@ -1,0 +1,53 @@
+[
+  {
+    "m": 1,
+    "theta": 0.7972538538137519,
+    "acc_full": 0.8822,
+    "acc_theta": 0.878,
+    "acc_drop": 0.0041999999999999815,
+    "flip_rate": 0.011,
+    "k_reg": 76,
+    "reg_rate": 0.0076,
+    "tau_mean": 259.5221,
+    "tau_p50": 89.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_theta_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 175
+  },
+  {
+    "m": 3,
+    "theta": 0.7671356960429613,
+    "acc_full": 0.8822,
+    "acc_theta": 0.8776,
+    "acc_drop": 0.0045999999999999375,
+    "flip_rate": 0.012,
+    "k_reg": 83,
+    "reg_rate": 0.0083,
+    "tau_mean": 251.0675,
+    "tau_p50": 85.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_theta_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 176
+  },
+  {
+    "m": 5,
+    "theta": 0.7671356960429613,
+    "acc_full": 0.8822,
+    "acc_theta": 0.8781,
+    "acc_drop": 0.0040999999999999925,
+    "flip_rate": 0.0105,
+    "k_reg": 73,
+    "reg_rate": 0.0073,
+    "tau_mean": 255.1881,
+    "tau_p50": 86.5,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_theta_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 176
+  }
+]

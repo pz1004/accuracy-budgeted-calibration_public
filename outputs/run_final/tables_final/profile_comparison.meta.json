@@ -1,0 +1,38 @@
+{
+  "run_dir": "outputs/run_final/run_higgs_expanded_v5_20260215_172543_1033658",
+  "results_root": "outputs/run_final",
+  "ranking_file": "outputs/run_final/run_higgs_expanded_v5_20260215_172543_1033658/profile_ranking_runtime.tsv",
+  "summary_csv": "outputs/run_final/tables_final/profile_comparison_summary.csv",
+  "table_body_tex": "outputs/run_final/tables_final/profile_comparison_table_body.tex",
+  "figure_out": "outputs/run_final/profile_comparison_higgs.png",
+  "profiles": [
+    {
+      "profile": "v5_balanced_runtime",
+      "certified": 5,
+      "total": 5,
+      "runtime_ok": true,
+      "qps_10_c16": 4696.360000000001,
+      "p99_10_c16": 7.231199999999999,
+      "td_10_c16_pct": 9.036,
+      "reg_ucb_mean_pct": 0.29736194125125953,
+      "acc_cost_mean_pct": -0.012238653748088968,
+      "flip_rate_mean_pct": 0.38,
+      "tau_mean": 496.2561,
+      "recommended": true
+    },
+    {
+      "profile": "v5_seed46_push",
+      "certified": 5,
+      "total": 5,
+      "runtime_ok": true,
+      "qps_10_c16": 4599.4800000000005,
+      "p99_10_c16": 7.218999999999999,
+      "td_10_c16_pct": 8.713999999999999,
+      "reg_ucb_mean_pct": 0.22168036046611292,
+      "acc_cost_mean_pct": -0.0346761856195843,
+      "flip_rate_mean_pct": 0.19,
+      "tau_mean": 507.3259,
+      "recommended": false
+    }
+  ]
+}

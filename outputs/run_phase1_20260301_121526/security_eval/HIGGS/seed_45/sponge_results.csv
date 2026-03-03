@@ -1,0 +1,3 @@
+dataset,seed,model,clean_p99_ms,attack_p99_ms,slowdown,clean_qps,attack_qps,success_threshold_tau,success_rate,tau_clean_mean,tau_attack_mean
+HIGGS,45,undefended,5.184819462903139,5.184819462903139,1.0,1793.2505914945211,1793.2505914945211,950,1.0,1000.0,1000.0
+HIGGS,45,defended,5.1996855085168985,5.1996855085168985,1.0,1856.7362765785122,1856.7362765785122,950,0.625,962.5,962.5

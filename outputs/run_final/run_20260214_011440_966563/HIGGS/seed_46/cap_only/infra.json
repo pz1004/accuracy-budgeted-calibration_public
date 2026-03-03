@@ -1,0 +1,222 @@
+[
+  {
+    "stress_frac": 0.0,
+    "concurrency": 1,
+    "p50_latency_ms": 1.5361705228792744,
+    "p90_latency_ms": 4.646857100317448,
+    "p99_latency_ms": 8.374244082037526,
+    "mean_latency_ms": 2.080043178483885,
+    "qps": 1701.3554808557171,
+    "mean_service_ms": 0.4755966343702193,
+    "throughput_degradation": 0.0
+  },
+  {
+    "stress_frac": 0.01,
+    "concurrency": 1,
+    "p50_latency_ms": 1.603205313572289,
+    "p90_latency_ms": 4.8770058855740235,
+    "p99_latency_ms": 9.224533989814102,
+    "mean_latency_ms": 2.176066996116628,
+    "qps": 1676.1493257905033,
+    "mean_service_ms": 0.48327749999999997,
+    "throughput_degradation": 0.014815337152548569
+  },
+  {
+    "stress_frac": 0.05,
+    "concurrency": 1,
+    "p50_latency_ms": 1.6643045111595711,
+    "p90_latency_ms": 5.168593484298389,
+    "p99_latency_ms": 9.521181953851977,
+    "mean_latency_ms": 2.2871936560029322,
+    "qps": 1597.3560415525194,
+    "mean_service_ms": 0.507225,
+    "throughput_degradation": 0.061127401341717236
+  },
+  {
+    "stress_frac": 0.1,
+    "concurrency": 1,
+    "p50_latency_ms": 1.6317373916622273,
+    "p90_latency_ms": 5.390604241599476,
+    "p99_latency_ms": 11.437319815286553,
+    "mean_latency_ms": 2.391886037760688,
+    "qps": 1511.421028065486,
+    "mean_service_ms": 0.5360715,
+    "throughput_degradation": 0.1116371357587782
+  },
+  {
+    "stress_frac": 0.25,
+    "concurrency": 1,
+    "p50_latency_ms": 1.9768545834658653,
+    "p90_latency_ms": 6.031650417741186,
+    "p99_latency_ms": 10.633217335273725,
+    "mean_latency_ms": 2.6948317069633267,
+    "qps": 1307.9736662284533,
+    "mean_service_ms": 0.6193865,
+    "throughput_degradation": 0.23121670870887467
+  },
+  {
+    "stress_frac": 0.0,
+    "concurrency": 4,
+    "p50_latency_ms": 0.6757002623922119,
+    "p90_latency_ms": 1.5555272358461032,
+    "p99_latency_ms": 2.5571617758460268,
+    "mean_latency_ms": 0.7771517767404136,
+    "qps": 6801.932742771861,
+    "mean_service_ms": 0.4755966343702193,
+    "throughput_degradation": 0.0
+  },
+  {
+    "stress_frac": 0.01,
+    "concurrency": 4,
+    "p50_latency_ms": 0.7244643390041716,
+    "p90_latency_ms": 1.619220711174574,
+    "p99_latency_ms": 2.7671791606151537,
+    "mean_latency_ms": 0.8110581459457058,
+    "qps": 6701.5936875283405,
+    "mean_service_ms": 0.48327749999999997,
+    "throughput_degradation": 0.014751550630980104
+  },
+  {
+    "stress_frac": 0.05,
+    "concurrency": 4,
+    "p50_latency_ms": 0.8398673200938855,
+    "p90_latency_ms": 1.6864386042014248,
+    "p99_latency_ms": 2.805593500622827,
+    "mean_latency_ms": 0.8541405533075412,
+    "qps": 6388.974653131183,
+    "mean_service_ms": 0.507225,
+    "throughput_degradation": 0.06071187488284291
+  },
+  {
+    "stress_frac": 0.1,
+    "concurrency": 4,
+    "p50_latency_ms": 0.9049999999999727,
+    "p90_latency_ms": 1.7519226950789062,
+    "p99_latency_ms": 3.3689855054126334,
+    "mean_latency_ms": 0.8956053356391228,
+    "qps": 6045.287517140895,
+    "mean_service_ms": 0.5360715,
+    "throughput_degradation": 0.11123973938657683
+  },
+  {
+    "stress_frac": 0.25,
+    "concurrency": 4,
+    "p50_latency_ms": 1.0499999999999545,
+    "p90_latency_ms": 1.9718086353476794,
+    "p99_latency_ms": 3.2017902735433452,
+    "mean_latency_ms": 1.0341951367454412,
+    "qps": 5229.7399508406825,
+    "mean_service_ms": 0.6193865,
+    "throughput_degradation": 0.23113912639049305
+  },
+  {
+    "stress_frac": 0.0,
+    "concurrency": 16,
+    "p50_latency_ms": 0.3100000000000023,
+    "p90_latency_ms": 1.0500000000000114,
+    "p99_latency_ms": 1.3436473519290129,
+    "mean_latency_ms": 0.5154254312833286,
+    "qps": 27163.31951648184,
+    "mean_service_ms": 0.4755966343702193,
+    "throughput_degradation": 0.0
+  },
+  {
+    "stress_frac": 0.01,
+    "concurrency": 16,
+    "p50_latency_ms": 0.32221324825280817,
+    "p90_latency_ms": 1.0525273286959675,
+    "p99_latency_ms": 1.3722541303337286,
+    "mean_latency_ms": 0.5281198885333517,
+    "qps": 26749.905645486393,
+    "mean_service_ms": 0.48327749999999997,
+    "throughput_degradation": 0.015219563674631176
+  },
+  {
+    "stress_frac": 0.05,
+    "concurrency": 16,
+    "p50_latency_ms": 0.3632395792808012,
+    "p90_latency_ms": 1.0717442504760029,
+    "p99_latency_ms": 1.4021506403325554,
+    "mean_latency_ms": 0.5563550832771395,
+    "qps": 25547.329497392493,
+    "mean_service_ms": 0.507225,
+    "throughput_degradation": 0.059491625024283734
+  },
+  {
+    "stress_frac": 0.1,
+    "concurrency": 16,
+    "p50_latency_ms": 0.39999999999997726,
+    "p90_latency_ms": 1.0774882509010093,
+    "p99_latency_ms": 1.4718946213106294,
+    "mean_latency_ms": 0.584448133225027,
+    "qps": 24174.354515616727,
+    "mean_service_ms": 0.5360715,
+    "throughput_degradation": 0.11003680897879597
+  },
+  {
+    "stress_frac": 0.25,
+    "concurrency": 16,
+    "p50_latency_ms": 0.7600910906245417,
+    "p90_latency_ms": 1.1652425244660207,
+    "p99_latency_ms": 1.4950159421041758,
+    "mean_latency_ms": 0.6801626923071691,
+    "qps": 20884.5552535787,
+    "mean_service_ms": 0.6193865,
+    "throughput_degradation": 0.23114863627375826
+  },
+  {
+    "stress_frac": 0.0,
+    "concurrency": 64,
+    "p50_latency_ms": 0.245000000000001,
+    "p90_latency_ms": 1.0499999999999998,
+    "p99_latency_ms": 1.0539473935646078,
+    "mean_latency_ms": 0.4771290863734303,
+    "qps": 107717.48166007134,
+    "mean_service_ms": 0.4755966343702193,
+    "throughput_degradation": 0.0
+  },
+  {
+    "stress_frac": 0.01,
+    "concurrency": 64,
+    "p50_latency_ms": 0.2525779655879177,
+    "p90_latency_ms": 1.0500000000000003,
+    "p99_latency_ms": 1.0745191930141282,
+    "mean_latency_ms": 0.48515243945416825,
+    "qps": 106105.5538127652,
+    "mean_service_ms": 0.48327749999999997,
+    "throughput_degradation": 0.01496440338619287
+  },
+  {
+    "stress_frac": 0.05,
+    "concurrency": 64,
+    "p50_latency_ms": 0.2750000000000057,
+    "p90_latency_ms": 1.0500000000000007,
+    "p99_latency_ms": 1.0921038563369487,
+    "mean_latency_ms": 0.5100432759681527,
+    "qps": 102052.44170347384,
+    "mean_service_ms": 0.507225,
+    "throughput_degradation": 0.052591648721188156
+  },
+  {
+    "stress_frac": 0.1,
+    "concurrency": 64,
+    "p50_latency_ms": 0.30849680800792445,
+    "p90_latency_ms": 1.0500000000000003,
+    "p99_latency_ms": 1.083333003548126,
+    "mean_latency_ms": 0.5385577908283775,
+    "qps": 96588.84182240916,
+    "mean_service_ms": 0.5360715,
+    "throughput_degradation": 0.10331321960145057
+  },
+  {
+    "stress_frac": 0.25,
+    "concurrency": 64,
+    "p50_latency_ms": 0.6649999999999991,
+    "p90_latency_ms": 1.0500000000000007,
+    "p99_latency_ms": 1.107496321471606,
+    "mean_latency_ms": 0.6227442741110117,
+    "qps": 82992.24533233735,
+    "mean_service_ms": 0.6193865,
+    "throughput_degradation": 0.2295378238210254
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002780602281336216,
+    "p99_latency_ms": 7.044207966880552,
+    "qps": 4262.0815084464675,
+    "throughput_degradation": 0.04468738898347091,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002780602281336216,
+    "p99_latency_ms": 7.061799687244464,
+    "qps": 4515.801015538313,
+    "throughput_degradation": 0.0553636283521024,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002780602281336216,
+    "p99_latency_ms": 7.105359005904357,
+    "qps": 4252.646378039509,
+    "throughput_degradation": 0.04449202121571949,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002780602281336216,
+    "p99_latency_ms": 7.111190399210146,
+    "qps": 4243.863419555795,
+    "throughput_degradation": 0.04403338263530632,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002780602281336216,
+    "p99_latency_ms": 7.138077972128226,
+    "qps": 4238.0933576730085,
+    "throughput_degradation": 0.04299234017318021,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002600301951474304,
+    "p99_latency_ms": 7.183617349350375,
+    "qps": 3894.607624766727,
+    "throughput_degradation": 0.027864963622702854,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002600301951474304,
+    "p99_latency_ms": 7.185270550687669,
+    "qps": 3880.967695715766,
+    "throughput_degradation": 0.027085836583319978,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  },
+  {
+    "K_cap": 1000,
+    "sigma": 0.0,
+    "risk_threshold": 95.0,
+    "K_safe": 800,
+    "reg_ucb": 0.002600301951474304,
+    "p99_latency_ms": 7.189684340893098,
+    "qps": 3891.0686587812856,
+    "throughput_degradation": 0.02739183816041002,
+    "acc_drop": -0.000500000000000056,
+    "reg_rate_search": 0.0
+  }
+]

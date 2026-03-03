@@ -1,0 +1,44 @@
+{
+  "theta_info": {
+    "theta": 1.7913535581956928,
+    "m": 1,
+    "acc_full": 0.9091092708543729,
+    "acc_theta": 0.907089476873359,
+    "acc_drop": 0.0020197939810139287,
+    "flip_rate": 0.0020197939810139365,
+    "k_reg": 20,
+    "reg_rate": 0.0020197939810139365,
+    "tau_mean": 479.5985659462735,
+    "tau_p50": 298.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_theta_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 167
+  },
+  "theta_safety_factor": 2.0,
+  "theta_selection_mode": "min_theta_under_acc_drop",
+  "theta_reg_rate_cap": null,
+  "theta_multipliers": [
+    1.0
+  ],
+  "risk_score_types": [
+    "flip_count"
+  ],
+  "certified_qps_floor": null,
+  "certified_p99_ceiling_ms": null,
+  "certified_td_ceiling": null,
+  "n_candidates": 24,
+  "n_search_feasible": 24,
+  "n_reg_search_feasible": 24,
+  "reg_search_feasible_threshold": 0.005,
+  "n_pareto": 5,
+  "candidates_to_certify": 15,
+  "reg_shortlist_top_k": 5,
+  "n_certified": 15,
+  "n_certified_runtime_feasible": 0,
+  "runtime_filter_used_for_selection": false,
+  "runtime_filter_fallback": false,
+  "n_pareto_certified": 5,
+  "selected_mode": "certified"
+}

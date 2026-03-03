@@ -1,0 +1,12 @@
+{
+  "theta": 0.8615772731685896,
+  "m": 11,
+  "K_cap": 1000,
+  "sigma": 0.0,
+  "risk_probe_trees": 100,
+  "risk_threshold": 90.0,
+  "K_safe": 1000,
+  "reg_ucb": 0.001846174959298398,
+  "certified": true,
+  "selection_mode": "certified"
+}

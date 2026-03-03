@@ -1,0 +1,10 @@
+{
+  "theta": 1.786229797406351,
+  "m": 1,
+  "seed": 42,
+  "K_cap": 200,
+  "sigma": 0.17862297974063512,
+  "risk_probe_trees": 50,
+  "risk_threshold": 99.0,
+  "K_safe": 25
+}

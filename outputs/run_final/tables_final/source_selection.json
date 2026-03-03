@@ -1,0 +1,161 @@
+{
+  "mode": "paper_final",
+  "results_dir": "outputs/run_final",
+  "baseline_run": "outputs/run_final/run_20260214_011440_966563",
+  "higgs_profile": {
+    "profile_dir": "outputs/run_final/run_higgs_expanded_v5_20260215_172543_1033658/v5_balanced_runtime",
+    "run_name": "run_higgs_expanded_v5_20260215_172543_1033658",
+    "profile_name": "v5_balanced_runtime",
+    "certified": "5/5",
+    "qps_10_c16": 4696.360000000001,
+    "p99_10_c16": 7.231199999999999,
+    "td_10_c16": 0.09036,
+    "reg_mean": 0.002973619412512595,
+    "runtime_ok": true
+  },
+  "higgs_profile_candidates": [
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v3_20260215_112323_1025310/v3_bsf12",
+      "run_name": "run_higgs_expanded_v3_20260215_112323_1025310",
+      "profile_name": "v3_bsf12",
+      "certified": "5/5",
+      "qps_10_c16": 4383.539999999999,
+      "p99_10_c16": 7.336799999999999,
+      "td_10_c16": 0.07946,
+      "reg_mean": 0.001138008421054134,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v3_20260215_112323_1025310/v3_bsf16",
+      "run_name": "run_higgs_expanded_v3_20260215_112323_1025310",
+      "profile_name": "v3_bsf16",
+      "certified": "5/5",
+      "qps_10_c16": 4383.539999999999,
+      "p99_10_c16": 7.336799999999999,
+      "td_10_c16": 0.07946,
+      "reg_mean": 0.001138008421054134,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v3_20260215_112323_1025310/v3_bsf20",
+      "run_name": "run_higgs_expanded_v3_20260215_112323_1025310",
+      "profile_name": "v3_bsf20",
+      "certified": "5/5",
+      "qps_10_c16": 4383.539999999999,
+      "p99_10_c16": 7.336799999999999,
+      "td_10_c16": 0.07946,
+      "reg_mean": 0.001138008421054134,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_120835_1027414/v4_bal_bsf12",
+      "run_name": "run_higgs_expanded_v4_20260215_120835_1027414",
+      "profile_name": "v4_bal_bsf12",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_120835_1027414/v4_fast_bsf10",
+      "run_name": "run_higgs_expanded_v4_20260215_120835_1027414",
+      "profile_name": "v4_fast_bsf10",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_120835_1027414/v4_safe_bsf14",
+      "run_name": "run_higgs_expanded_v4_20260215_120835_1027414",
+      "profile_name": "v4_safe_bsf14",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_120835_1027414/v4_safe_bsf16",
+      "run_name": "run_higgs_expanded_v4_20260215_120835_1027414",
+      "profile_name": "v4_safe_bsf16",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_133302_1031091/v4_bal_bsf12",
+      "run_name": "run_higgs_expanded_v4_20260215_133302_1031091",
+      "profile_name": "v4_bal_bsf12",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_133302_1031091/v4_fast_bsf10",
+      "run_name": "run_higgs_expanded_v4_20260215_133302_1031091",
+      "profile_name": "v4_fast_bsf10",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_133302_1031091/v4_safe_bsf14",
+      "run_name": "run_higgs_expanded_v4_20260215_133302_1031091",
+      "profile_name": "v4_safe_bsf14",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v4_20260215_133302_1031091/v4_safe_bsf16",
+      "run_name": "run_higgs_expanded_v4_20260215_133302_1031091",
+      "profile_name": "v4_safe_bsf16",
+      "certified": "5/5",
+      "qps_10_c16": 4660.12,
+      "p99_10_c16": 7.219200000000001,
+      "td_10_c16": 0.08897999999999999,
+      "reg_mean": 0.0028754229129135905,
+      "runtime_ok": false
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v5_20260215_172543_1033658/v5_balanced_runtime",
+      "run_name": "run_higgs_expanded_v5_20260215_172543_1033658",
+      "profile_name": "v5_balanced_runtime",
+      "certified": "5/5",
+      "qps_10_c16": 4696.360000000001,
+      "p99_10_c16": 7.231199999999999,
+      "td_10_c16": 0.09036,
+      "reg_mean": 0.002973619412512595,
+      "runtime_ok": true
+    },
+    {
+      "profile_dir": "outputs/run_final/run_higgs_expanded_v5_20260215_172543_1033658/v5_seed46_push",
+      "run_name": "run_higgs_expanded_v5_20260215_172543_1033658",
+      "profile_name": "v5_seed46_push",
+      "certified": "5/5",
+      "qps_10_c16": 4599.4800000000005,
+      "p99_10_c16": 7.218999999999999,
+      "td_10_c16": 0.08714,
+      "reg_mean": 0.002216803604661129,
+      "runtime_ok": true
+    }
+  ]
+}

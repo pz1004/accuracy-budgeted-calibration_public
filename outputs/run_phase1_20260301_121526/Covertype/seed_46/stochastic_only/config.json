@@ -1,0 +1,12 @@
+{
+  "method": "stochastic_only",
+  "theta": 1.7913535581956928,
+  "m": 1,
+  "K_cap": 1000,
+  "sigma": 0.0,
+  "risk_probe_trees": 50,
+  "risk_score_type": "flip_count",
+  "risk_threshold": 100.0,
+  "K_safe": 1000,
+  "ablation_reference": "selected_proposed_config"
+}

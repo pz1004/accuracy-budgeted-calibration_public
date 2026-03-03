@@ -1,0 +1,21 @@
+{
+  "theta_info": {
+    "theta": 1.7279530240281584,
+    "m": 1,
+    "acc_full": 0.9102879993537182,
+    "acc_theta": 0.9081067980773114,
+    "acc_drop": 0.0021812012764067523,
+    "flip_rate": 0.0026659126711637113,
+    "tau_mean": 461.18895665872276,
+    "tau_p50": 251.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0
+  },
+  "n_candidates": 24,
+  "n_search_feasible": 24,
+  "n_pareto": 3,
+  "candidates_to_certify": 15,
+  "n_certified": 15,
+  "n_pareto_certified": 3,
+  "selected_mode": "certified"
+}

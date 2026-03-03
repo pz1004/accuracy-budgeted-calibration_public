@@ -1,0 +1,3 @@
+dataset,seed,model,clean_p99_ms,attack_p99_ms,slowdown,clean_qps,attack_qps,success_threshold_tau,success_rate,tau_clean_mean,tau_attack_mean
+EPSILON,43,undefended,5.184819462903139,5.184819462903139,1.0,1793.2505914945211,1793.2505914945211,950,1.0,1000.0,1000.0
+EPSILON,43,defended,5.184819462903139,5.184819462903139,1.0,1793.2505914945211,1793.2505914945211,950,1.0,1000.0,1000.0

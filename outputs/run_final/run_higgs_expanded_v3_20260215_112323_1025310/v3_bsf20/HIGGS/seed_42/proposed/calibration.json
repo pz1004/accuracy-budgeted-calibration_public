@@ -1,0 +1,39 @@
+{
+  "theta_info": {
+    "theta": 0.9585250426487344,
+    "m": 7,
+    "acc_full": 0.723,
+    "acc_theta": 0.723,
+    "acc_drop": 0.0,
+    "flip_rate": 0.0,
+    "k_reg": 0,
+    "reg_rate": 0.0,
+    "tau_mean": 516.681,
+    "tau_p50": 397.0,
+    "tau_p90": 1000.0,
+    "tau_p99": 1000.0,
+    "selection_mode": "min_reg_rate_under_acc_drop",
+    "n_theta_candidates": 200,
+    "n_theta_feasible": 166
+  },
+  "theta_safety_factor": 20.0,
+  "theta_selection_mode": "min_reg_rate_under_acc_drop",
+  "theta_reg_rate_cap": null,
+  "theta_multipliers": [
+    1.0,
+    1.25,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "n_candidates": 280,
+  "n_search_feasible": 280,
+  "n_reg_search_feasible": 280,
+  "reg_search_feasible_threshold": 0.005,
+  "n_pareto": 32,
+  "candidates_to_certify": 6,
+  "reg_shortlist_top_k": 5,
+  "n_certified": 6,
+  "n_pareto_certified": 2,
+  "selected_mode": "certified"
+}

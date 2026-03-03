@@ -1,0 +1,28 @@
+{
+  "results_dir": "outputs/run_final",
+  "selected_profile": {
+    "profile_dir": "outputs/run_final/run_higgs_expanded_v5_20260215_172543_1033658/v5_balanced_runtime",
+    "run_name": "run_higgs_expanded_v5_20260215_172543_1033658",
+    "profile_name": "v5_balanced_runtime",
+    "certified": 5,
+    "total": 5,
+    "qps_10_c16": 4696.360000000001,
+    "p99_10_c16": 7.231199999999999,
+    "td_10_c16": 0.09036,
+    "reg_mean": 0.002973619412512595,
+    "runtime_ok": true,
+    "run_timestamp": "20260215_172543"
+  },
+  "plot_info": {
+    "plot_source_dir": "outputs/run_final/run_higgs_expanded_v5_20260215_172543_1033658/v5_balanced_runtime",
+    "n_seed_dirs": 5,
+    "n_certified_points": 41,
+    "n_selected_points": 5,
+    "output_path": "outputs/run_final/pareto_front.png"
+  },
+  "security_plot_info": {
+    "security_json": "outputs/run_phase1_20260301_121526/security_eval/HIGGS/seed_42/security_eval.json",
+    "gain_out": "outputs/run_final/gain_regression_dist.png",
+    "roc_out": "outputs/run_final/risk_score_roc.png"
+  }
+}
